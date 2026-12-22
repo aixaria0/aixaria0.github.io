@@ -1,5 +1,5 @@
 {
-  "observed_at": "2026-11-22",
+  "observed_at": "2026-12-22",
   "repositories": [
     {
       "id": "1381771667",
@@ -77,6 +77,34 @@
         "security-testing",
         "typescript"
       ],
+      "default_branch": "main"
+    },
+    {
+      "id": "1475628615",
+      "name": "AIX-AGENT",
+      "description": "Web-first workspace for multi-model intelligence and Quantum OS room-agent portability. It prepares configurations; it does not automatically join or host room agents.",
+      "url": "https://github.com/aixaria0/AIX-AGENT",
+      "homepage": "",
+      "private": false,
+      "archived": false,
+      "fork": null,
+      "pushed_at": "2026-11-28T17:35:41Z",
+      "language": null,
+      "topics": [],
+      "default_branch": "main"
+    },
+    {
+      "id": "1473740617",
+      "name": "Aix-gold-analysis",
+      "description": "Browser-based gold-market dashboard for price, liquidity, and scenario analysis. Forecast outputs are research scenarios, not performance guarantees.",
+      "url": "https://github.com/aixaria0/Aix-gold-analysis",
+      "homepage": "",
+      "private": false,
+      "archived": false,
+      "fork": null,
+      "pushed_at": "2026-11-26T23:15:38Z",
+      "language": null,
+      "topics": [],
       "default_branch": "main"
     },
     {
@@ -308,6 +336,20 @@
       "default_branch": "main"
     },
     {
+      "id": "1490668506",
+      "name": "Chimera-omnia",
+      "description": "Public repository; README and reviewed project summary are not available in the default branch snapshot.",
+      "url": "https://github.com/aixaria0/Chimera-omnia",
+      "homepage": "",
+      "private": false,
+      "archived": false,
+      "fork": null,
+      "pushed_at": "2026-12-10T01:49:34Z",
+      "language": null,
+      "topics": [],
+      "default_branch": "main"
+    },
+    {
       "id": "1404971488",
       "name": "CHIMERA-ONE",
       "description": "Control plane composing versioned CHIMERA capabilities while preserving component trust and evidence boundaries.",
@@ -520,6 +562,34 @@
         "regression-testing",
         "security-research"
       ],
+      "default_branch": "main"
+    },
+    {
+      "id": "1490635538",
+      "name": "loop-quantum-gravity-lab",
+      "description": "Public repository; README and reviewed project summary are not available in the default branch snapshot.",
+      "url": "https://github.com/aixaria0/loop-quantum-gravity-lab",
+      "homepage": "",
+      "private": false,
+      "archived": false,
+      "fork": null,
+      "pushed_at": "2026-12-10T01:05:33Z",
+      "language": null,
+      "topics": [],
+      "default_branch": "main"
+    },
+    {
+      "id": "1490647867",
+      "name": "monarch-turbo-brave-fern",
+      "description": "Public repository; README and reviewed project summary are not available in the default branch snapshot.",
+      "url": "https://github.com/aixaria0/monarch-turbo-brave-fern",
+      "homepage": "",
+      "private": false,
+      "archived": false,
+      "fork": null,
+      "pushed_at": "2026-12-10T01:22:28Z",
+      "language": null,
+      "topics": [],
       "default_branch": "main"
     },
     {
@@ -761,6 +831,34 @@
       "default_branch": "main"
     },
     {
+      "id": "1489212555",
+      "name": "rev-settlement-spec",
+      "description": "Research draft on reserve-backed issuer accounting, payment lifecycle, recovery, and formalized settlement properties; not an adopted production design.",
+      "url": "https://github.com/aixaria0/rev-settlement-spec",
+      "homepage": "",
+      "private": false,
+      "archived": false,
+      "fork": null,
+      "pushed_at": "2026-12-09T10:50:59Z",
+      "language": null,
+      "topics": [],
+      "default_branch": "main"
+    },
+    {
+      "id": "1503210202",
+      "name": "rhogov",
+      "description": "Governance app for the Rholo node: groups, liquid democracy, trust and accountability, multi-stakeholder councils, and inboxes. Public Testnet acceptance remains separately gated.",
+      "url": "https://github.com/aixaria0/rhogov",
+      "homepage": "",
+      "private": false,
+      "archived": false,
+      "fork": null,
+      "pushed_at": "2026-12-17T17:01:12Z",
+      "language": null,
+      "topics": [],
+      "default_branch": "main"
+    },
+    {
       "id": "1441894332",
       "name": "rholo-review",
       "description": "RHOLO repository copy",
@@ -901,6 +999,20 @@
         "reading",
         "shahnameh"
       ],
+      "default_branch": "main"
+    },
+    {
+      "id": "1490658733",
+      "name": "shor-recovery",
+      "description": "Public repository; README and reviewed project summary are not available in the default branch snapshot.",
+      "url": "https://github.com/aixaria0/shor-recovery",
+      "homepage": "",
+      "private": false,
+      "archived": false,
+      "fork": null,
+      "pushed_at": "2026-12-10T01:36:43Z",
+      "language": null,
+      "topics": [],
       "default_branch": "main"
     },
     {
