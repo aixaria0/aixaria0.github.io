@@ -267,9 +267,9 @@ if (astralCanvas) {
 const metricValues=$$('[data-count]');
 const formatMetric=n=>new Intl.NumberFormat(isFa?'fa-IR':'en-US').format(Math.round(n));
 const animateMetric=el=>{
-  const end=Number(el.dataset.count);if(!Number.isFinite(end)||reducedMotion.matches){el.textContent=formatMetric(end||0);return}
+  const end=Number(el.dataset.count),motionAllowed=()=>!reducedMotion.matches&&document.documentElement.dataset.motion!=='paused'&&!document.hidden&&!navigator.connection?.saveData;if(!Number.isFinite(end)||!motionAllowed()){el.textContent=formatMetric(end||0);return}
   const start=performance.now(),duration=780;
-  const tick=now=>{const p=Math.min(1,(now-start)/duration),e=1-Math.pow(1-p,3);el.textContent=formatMetric(end*e);if(p<1)requestAnimationFrame(tick)};requestAnimationFrame(tick);
+  const tick=now=>{if(!motionAllowed()){el.textContent=formatMetric(end);return}const p=Math.min(1,(now-start)/duration),e=1-Math.pow(1-p,3);el.textContent=formatMetric(end*e);if(p<1)requestAnimationFrame(tick)};requestAnimationFrame(tick);
 };
 if('IntersectionObserver'in window&&metricValues.length){const io=new IntersectionObserver(entries=>{for(const entry of entries)if(entry.isIntersecting){animateMetric(entry.target);io.unobserve(entry.target)}},{threshold:.45});metricValues.forEach(el=>io.observe(el))}else metricValues.forEach(el=>animateMetric(el));
 

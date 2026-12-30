@@ -1,0 +1,59 @@
+/* Eclipse / choreography — all additions are decorative and content remains readable without motion. */
+.eclipse-satellite{position:absolute;inset:9% 9%;pointer-events:none;border-radius:50%;opacity:0;transform-origin:50% 50%;z-index:2}
+.eclipse-satellite::after{content:"";position:absolute;left:50%;top:0;width:5px;height:5px;border-radius:50%;background:#ffe5b6;box-shadow:0 0 11px #eac48b9c;transform:translate(-50%,-50%)}
+.eclipse-satellite.satellite-outer{inset:-1% 3%}
+.eclipse-satellite.satellite-outer::after{width:3px;height:3px;background:#a4dbe2;box-shadow:0 0 9px #a4dbe2aa}
+html[data-motion=running] .astral-hero.motion-active .satellite-inner{opacity:.9;animation:eclipse-satellite 17s linear infinite}
+html[data-motion=running] .astral-hero.motion-active .satellite-outer{opacity:.65;animation:eclipse-satellite 27s linear infinite reverse}
+@keyframes eclipse-satellite{from{transform:rotate(0turn)}to{transform:rotate(1turn)}}
+html[data-motion=running] .astral-hero.motion-active .studio-sigil::after{animation-play-state:running}
+.astral-hero:not(.motion-active) .studio-sigil::after,.astral-hero:not(.motion-active) .studio-portrait .hero-mark{animation-play-state:paused}
+.studio-visual .verity-stream{pointer-events:none}
+.verity-stream path{stroke:#f6dfa6;stroke-width:2.8;stroke-linecap:round;stroke-dasharray:13 100;stroke-dashoffset:0;opacity:0;vector-effect:non-scaling-stroke}
+.verity-stream .stream-cool{stroke:#9bdfde}
+.verity-stream .stream-ring{stroke:#e9c78e;stroke-width:1.2;opacity:0;transform-box:fill-box;transform-origin:center}
+.verity-stream .stream-ring.stream-cool{stroke:#9bdfde}
+.studio-visual .visual-signal{animation-play-state:paused}
+html[data-motion=running] .studio-visual.motion-active .visual-signal{animation-play-state:running}
+html[data-motion=running] .studio-visual.motion-active .stream-input{animation:stream-input 7s linear infinite}
+html[data-motion=running] .studio-visual.motion-active .stream-fork{animation:stream-fork 7s linear infinite}
+html[data-motion=running] .studio-visual.motion-active .stream-join{animation:stream-join 7s linear infinite}
+html[data-motion=running] .studio-visual.motion-active .stream-witness{animation:stream-witness 7s linear infinite}
+html[data-motion=running] .studio-visual.motion-active .stream-execution{animation:stream-execution 7s ease-out infinite}
+html[data-motion=running] .studio-visual.motion-active .stream-result{animation:stream-result 7s ease-out infinite}
+@keyframes stream-input{0%{opacity:0;stroke-dashoffset:0}3%{opacity:1}17%{opacity:1;stroke-dashoffset:-100}20%,100%{opacity:0;stroke-dashoffset:-113}}
+@keyframes stream-fork{0%,16%{opacity:0;stroke-dashoffset:0}19%{opacity:1}39%{opacity:1;stroke-dashoffset:-100}42%,100%{opacity:0;stroke-dashoffset:-113}}
+@keyframes stream-join{0%,42%{opacity:0;stroke-dashoffset:0}45%{opacity:1}63%{opacity:1;stroke-dashoffset:-100}66%,100%{opacity:0;stroke-dashoffset:-113}}
+@keyframes stream-witness{0%,67%{opacity:0;stroke-dashoffset:0}70%{opacity:1}83%{opacity:1;stroke-dashoffset:-100}86%,100%{opacity:0;stroke-dashoffset:-113}}
+@keyframes stream-execution{0%,36%{opacity:0;transform:scale(.88)}39%{opacity:.76;transform:scale(1)}52%,100%{opacity:0;transform:scale(1.23)}}
+@keyframes stream-result{0%,62%{opacity:0;transform:scale(.9)}65%{opacity:.8;transform:scale(1)}84%,100%{opacity:0;transform:scale(1.32)}}
+/* One-time, restrained transitions never hide or move content out of reach. */
+html[data-motion=running] .motion-entering{animation:eclipse-arrive .64s cubic-bezier(.22,.8,.25,1) var(--entry-delay,0ms) both}
+@keyframes eclipse-arrive{from{opacity:.64;transform:translateY(12px)}to{opacity:1;transform:translateY(0)}}
+@media (hover:hover) and (pointer:fine){
+ html[data-motion=running] .studio-family>a,html[data-motion=running] .project:not(.featured),html[data-motion=running] .source-note,html[data-motion=running] .atlas-card{transition:background .28s,border-color .28s,box-shadow .3s}
+ html[data-motion=running] .studio-family>a:hover,html[data-motion=running] .project:not(.featured):hover,html[data-motion=running] .source-note:hover,html[data-motion=running] .atlas-card:hover{box-shadow:inset 0 1px 0 #eac48b88}
+ html[data-motion=running] .hero-route a em,html[data-motion=running] .hero-actions .text-link svg,html[data-motion=running] .studio-actions .text-link span,html[data-motion=running] .studio-family a i{transition:transform .28s cubic-bezier(.2,.8,.2,1)}
+ html[data-motion=running] .hero-route a:hover em,html[data-motion=running] .hero-actions .text-link:hover svg,html[data-motion=running] .studio-actions .text-link:hover span,html[data-motion=running] .studio-family a:hover i{transform:translate(3px,-3px)}
+}
+@media(prefers-reduced-motion:reduce){
+ .eclipse-satellite,.verity-stream{display:none!important}
+ .motion-entering{opacity:1!important;transform:none!important;animation:none!important}
+}
+html[data-motion=paused] .motion-entering{opacity:1!important;transform:none!important;animation:none!important}
+html[data-motion=paused] .eclipse-satellite,html[data-motion=paused] .verity-stream{display:none!important}
+/* Diagram captions reserve their own rows; evidence text cannot overlap a footer. */
+.studio-visual{display:grid;grid-template-columns:1fr;grid-template-rows:auto minmax(0,1fr) auto;gap:8px;padding:clamp(17px,4.2%,36px);align-items:center}
+.studio-visual .visual-caption,.studio-visual .visual-footer{position:relative;inset:auto;justify-self:center;align-self:center;width:78%;z-index:2;white-space:nowrap;gap:7px;letter-spacing:0;font-size:clamp(7px,.8vw,10px)}
+.studio-visual .visual-caption{grid-column:1;grid-row:1}
+.studio-visual .visual-footer{grid-column:1;grid-row:3}
+.studio-visual .verity-diagram{grid-column:1;grid-row:2;max-height:100%;width:min(87%,365px)}
+.studio-proof-qualitative strong{font:500 clamp(14px,1.7vw,21px)/1.28 var(--sans);letter-spacing:-.02em;color:#eac48b;overflow-wrap:anywhere}
+.studio-proof-qualitative span{margin-top:7px;line-height:1.55}
+@media(max-width:500px){
+ .studio-visual .visual-caption,.studio-visual .visual-footer{width:88%;font-size:7px}
+}
+/* The radial background is decorative, not a crop mask for captions. */
+.studio-visual{overflow:visible}
+.studio-visual .visual-caption,.studio-visual .visual-footer{width:88%;font-size:clamp(8px,.9vw,11px)}
+html[lang=fa] .studio-proof-qualitative strong{font-family:Vazirmatn,Tahoma,sans-serif;line-height:1.55;letter-spacing:0}
