@@ -24,7 +24,7 @@ html[dir=rtl] .studio-top-mark{inset-inline-start:auto;left:50%}
 .astral-hero .hero-manifesto{max-width:585px;font-size:clamp(29px,3.8vw,48px)}
 .astral-hero .studio-portrait{position:relative;isolation:isolate;width:calc(100% + 28px);max-width:690px;aspect-ratio:1616/1576;margin:0 -14px;z-index:2;display:grid;place-items:center}
 .astral-hero .studio-portrait::before,.astral-hero .studio-portrait::after{display:none!important}
-.astral-hero .studio-portrait .hero-mark{display:block;width:100%;height:auto;max-width:100%;opacity:.85;filter:brightness(1.36) saturate(.87);mask-image:linear-gradient(to right,transparent 0%,#000 13%,#000 85%,transparent 100%),linear-gradient(to bottom,transparent 0%,#000 9%,#000 83%,transparent 100%);mask-composite:intersect;animation:portrait-breathe 18s ease-in-out infinite;transform-origin:53% 50%;transition:none;pointer-events:none}
+.astral-hero .studio-portrait .hero-mark{display:block;width:100%;height:auto;max-width:100%;opacity:.38;filter:brightness(1.36) saturate(.87);mask-image:linear-gradient(to right,transparent 0%,#000 13%,#000 85%,transparent 100%),linear-gradient(to bottom,transparent 0%,#000 9%,#000 83%,transparent 100%);mask-composite:intersect;animation:portrait-breathe 18s ease-in-out infinite;transform-origin:53% 50%;transition:none;pointer-events:none}
 @keyframes portrait-breathe{0%,100%{transform:translateY(0)}50%{transform:translateY(-5px)}}
 .astral-hero .hero-actions .button,.studio-actions .button,.button.primary{border-radius:100px;box-shadow:none;padding-inline:24px}
 .hero-route{border-top-color:var(--fluid-line);grid-column:1/-1;align-self:end}
@@ -115,3 +115,5 @@ html[dir=rtl] .studio-feature-body{padding:34px 0 35px 32px}
  .site-header .header-inner>.locale-switch{position:absolute;inset-inline-end:49px;top:50%;transform:translateY(-50%);margin:0!important;min-width:42px;width:42px;padding:0!important}
  .site-header .header-inner>.menu-toggle{position:absolute;inset-inline-end:0;top:50%;transform:translateY(-50%);margin:0!important;min-width:42px;width:42px;padding:0!important}
 }
+
+.astral-hero .studio-portrait{mix-blend-mode:screen}
