@@ -1,4 +1,4 @@
-import './system-field.js?v=20261026';
+import './system-field.js?v=20261230r2';
 const $ = selector => document.querySelector(selector);
 const $$ = selector => [...document.querySelectorAll(selector)];
 const reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)');
@@ -227,17 +227,17 @@ if (astralCanvas) {
     if(local>.92&&s.depth<=1){ctx.beginPath();ctx.arc(ex+pointerX,ey+pointerY,.75,0,6.283);ctx.fillStyle=`rgba(${color},.72)`;ctx.fill();}
   };
   const draw=(time,staticFrame=false)=>{
-    if(!ctx||!w||!h)return;ctx.clearRect(0,0,w,h);pointerX+=(targetX-pointerX)*.045;pointerY+=(targetY-pointerY)*.045;ctx.globalCompositeOperation='lighter';
+    if(!ctx||!w||!h)return;ctx.clearRect(0,0,w,h);pointerX+=(targetX-pointerX)*.025;pointerY+=(targetY-pointerY)*.025;ctx.globalCompositeOperation='lighter';
     for(const s of stars){const tw=staticFrame?1:(.68+.32*Math.sin(time*.0011+s.p));ctx.beginPath();ctx.arc(s.x+pointerX*.18,s.y+pointerY*.18,s.r,0,6.283);ctx.fillStyle=`rgba(${IVORY},${s.a*tw})`;ctx.fill();}
-    const cx=w*.5,cy=h*.37,cycle=(time%12000)/12000,grow=cycle<.72?Math.min(1,cycle/.54):1;
+    const cx=w*.5,cy=h*.37,cycle=.5-.5*Math.cos(time*.00029),grow=staticFrame?1:.76+.24*cycle;
     orbit(cx,cy,w*.29,h*.13,time*.000014,GOLD,.15,[2,8]);orbit(cx,cy,w*.225,h*.19,-time*.000011,GREEN,.12,[1,10]);orbit(cx,cy,w*.355,h*.09,time*.000007,GREEN,.065,[1,14]);
     for(const s of segments)curve(s,time,grow);
-    for(const l of links){const alpha=.035*(1-l.d/l.max);ctx.beginPath();ctx.moveTo(l.a.x+pointerX,l.a.y+pointerY);ctx.lineTo(l.b.x+pointerX,l.b.y+pointerY);ctx.strokeStyle=`rgba(${col(l.tone)},${alpha})`;ctx.lineWidth=.45;ctx.stroke();}
+    for(const l of links){const alpha=.075*(1-l.d/l.max);ctx.beginPath();ctx.moveTo(l.a.x+pointerX,l.a.y+pointerY);ctx.lineTo(l.b.x+pointerX,l.b.y+pointerY);ctx.strokeStyle=`rgba(${col(l.tone)},${alpha})`;ctx.lineWidth=.45;ctx.stroke();}
     for(const a of nodes){const c=col(a.tone),glow=.6+.4*Math.sin(time*.0013+a.p*8);ctx.beginPath();ctx.arc(a.x+pointerX,a.y+pointerY,.95+glow*.38,0,6.283);ctx.fillStyle=`rgba(${c},${.28+glow*.24})`;ctx.fill();}
     for(const e of causal){
       ctx.beginPath();ctx.moveTo(e.x1,e.y1);ctx.lineTo(e.x2,e.y2);
       ctx.strokeStyle=`rgba(${e.tone},.14)`;ctx.lineWidth=.7;ctx.stroke();
-      const progress=staticFrame?.48:(time*.00016+e.phase)%1;
+      const progress=staticFrame?.48:(time*.000115+e.phase)%1;
       ctx.beginPath();ctx.arc(e.x1+(e.x2-e.x1)*progress,e.y1+(e.y2-e.y1)*progress,1.35,0,6.283);
       ctx.fillStyle=`rgba(${e.tone},.43)`;ctx.fill();
     }
