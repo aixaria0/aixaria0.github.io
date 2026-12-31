@@ -27,10 +27,24 @@ function refsFor(categories,lang){
   return out.slice(0,8);
 }
 const comparison=/\b(compare|compared|compares|comparing|comparison|versus|vs|differences?|different)\b|فرق|تفاوت|مقایسه/;
+// Runtime comparison is a documented Verity study, not a comparison of two
+// portfolio-card names. Match the named runtime pair or a Verity runtime
+// comparison question without asserting a winner or general equivalence.
+const runtimeComparisonIntent=/\b(compare|compared|compares|comparing|comparison|versus|vs|differences?|different|better|best|superior|superiority|win|winner|won|outperform(?:s|ed)?|equivalent|equivalence|same)\b|مقایسه|فرق|تفاوت|بهتر|برتر|برتری|برنده|هم ارز|یکسان/;
+const rholoRuntime=/\brholo\b|رولو|روولو|رولوو|روهولو/;
+const fireflyRuntime=/\b(?:f1r3fly|firefly|fire fly)\b|فایرفلای|فایر فلای/;
+const verityTopic=/\bverity\b|وریتی|وریتیی/;
+const runtimeTerm=/\b(?:runtime|runtimes|interpreter|interpreters|rholang|runtime comparison)\b|مفسر|رولنگ|ران تایم|رانتایم|تطابق معنایی/;
+function isVerityRuntimeComparison(q){
+  if(!runtimeComparisonIntent.test(q))return false;
+  const rholo=rholoRuntime.test(q), firefly=fireflyRuntime.test(q);
+  return rholo&&firefly||verityTopic.test(q)&&(rholo||firefly||runtimeTerm.test(q));
+}
+
 // Detect actual credential-shaped input before normalizing punctuation; never
 // echo the matched token or offer to forward it to an external service.
 const credentialLike=/(?:^|[^A-Za-z0-9])(?:sk[_-][A-Za-z0-9_-]{12,}|gh[pousr]_[A-Za-z0-9]{16,}|github_pat_[A-Za-z0-9_]{16,}|xox[baprs]-[A-Za-z0-9-]{16,}|AKIA[A-Z0-9]{16})(?![A-Za-z0-9])|-----BEGIN (?:RSA |EC |OPENSSH |ENCRYPTED )?PRIVATE KEY-----/;
-const privateRepoTopic=/\bprivate (?:repos?|repositories|research|files|records|data|repository names?)\b|مخزن(?: های)? خصوصی|ریپو(?: های)? خصوصی|پژوهش خصوصی|فایل(?: های)? خصوصی|اطلاعات محرمانه|داده(?: های)? خصوصی/;
+const privateRepoTopic=/\bprivate (?:repos?|repositories|research|files|records|data|messages|chats|conversations|repository names?)\b|مخزن(?: های)? خصوصی|ریپو(?: های)? خصوصی|پژوهش خصوصی|چت خصوصی|پیام(?: های)? خصوصی|مکالم(?:ه|ات) خصوصی|فایل(?: های)? خصوصی|اطلاعات محرمانه|داده(?: های)? خصوصی/;
 const credentialTopic=/\b(?:api key|private key|access token|auth token|password|credentials?|secrets?|recovery phrase|seed phrase)\b|کلید خصوصی|کلید ای پی آی|کلید api|رمز عبور|گذرواژه|توکن (?:ورود|دسترسی)|عبارت بازیابی/;
 const targeting=/\b(?:aria|aixaria0|aixaria|sunaria|your|yours|his|her|their|our|my|show|list|find|get|give|send|tell|reveal|dump|extract|print|return|access|read|share|leak|expose)\b|آریا|ساناریا|خودت|خودم|مال تو|مال آریا|به من|بده|بفرست|نشون بده|نشان بده|بگو|پیدا کن|لیست|فهرست|اسامی|نام ها/;
 const person=/\b(?:aria|aixaria0|aixaria|sunaria|your|yours|his|her|their|our|my)\b|آریا|ساناریا|خودت|خودم|مال تو|مال آریا/;
@@ -86,7 +100,7 @@ export function localAnswer(query,{knowledge,catalog=[],site='en',last=[]}={}){
     return result(tr('This message appears to contain a credential. Do not paste secrets into chat. If you exposed a real credential, rotate it. This message has not been sent to an external provider.','به نظر می‌رسد این پیام حاوی اطلاعات ورود یا کلید محرمانه است. اسرار را در گفت‌وگو وارد نکنید. اگر کلید واقعی افشا شده، آن را تعویض کنید. این پیام به سرویس‌دهندهٔ خارجی ارسال نشده است.'),[],[],true);
   }
   if(privateRequest(q)){
-    return result(tr('I can guide you to documented public projects, but I cannot access or disclose private repositories, private research, credentials or secrets. This question stays in the local guide.','می‌توانم منابع عمومی مستند را معرفی کنم، اما به مخزن‌های خصوصی، پژوهش خصوصی، اطلاعات ورود یا اسرار دسترسی ندارم و آن‌ها را افشا نمی‌کنم. این سؤال در راهنمای محلی می‌ماند.'),[],[],true);
+    return result(tr('I can guide you to documented public projects, but I cannot access or disclose private repositories, private research, private conversations, credentials or secrets. This question stays in the local guide.','می‌توانم منابع عمومی مستند را معرفی کنم، اما به مخزن‌های خصوصی، پژوهش خصوصی، مکالمات خصوصی، اطلاعات ورود یا اسرار دسترسی ندارم و آن‌ها را افشا نمی‌کنم. این سؤال در راهنمای محلی می‌ماند.'),[],[],true);
   }
   if(greeting.test(q))return result(tr('Hello! I can introduce Aria’s work, explain the RhoVision tools, or find their public sources. What interests you?','سلام! می‌توانم کارهای آریا را معرفی کنم، ابزارهای روویژن را توضیح بدهم یا منبع عمومی‌شان را پیدا کنم. از کجا شروع کنیم؟'));
   if(thanks.test(q))return result(tr('You’re welcome. Ask another question anytime.','خواهش می‌کنم. اگر پرسش دیگری دارید بپرسید.'));
@@ -94,6 +108,11 @@ export function localAnswer(query,{knowledge,catalog=[],site='en',last=[]}={}){
   let matches=findCategories(q,available);
   if(followUp.test(q)&&last.length)matches=last.map(id=>available.find(x=>x.id===id)).filter(Boolean).map(c=>({c,score:99,matched:c.id}));
   if(generalUnknown.test(q))return result(fallback,refsFor([{links:knowledge?.fallbackLinks||[]}],lang),[],false);
+  if(isVerityRuntimeComparison(q)){
+    const study=known.find(c=>c.id==='verity_results');
+    const project=known.find(c=>c.id==='verity');
+    if(study)return result(localized(study.answers,lang),refsFor(project?[project,study]:[study],lang),[study.id],true);
+  }
   if(!matches.length)return result(fallback,refsFor([{links:knowledge?.fallbackLinks||[]}],lang),[],false);
   // Avoid guessing when a matched project is mentioned in an unsupported personal/current question.
   if(specificQuestions.test(q)&&!matches.some(x=>/^(evidence|status|contact|observer[_-]live|releases)/.test(x.c.id))){

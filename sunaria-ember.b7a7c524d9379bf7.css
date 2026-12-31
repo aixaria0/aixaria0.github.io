@@ -1,0 +1,147 @@
+/* Sunaria / ember glass — warm, translucent motion against ink-burgundy. */
+body.portfolio-edition {
+  --expo-ink:#fff3e5;--expo-muted:#dac7be;--expo-metal:#f2c291;--expo-aqua:#e8aa9a;
+  --expo-line:#efbc9f2c;--expo-panel:#261519;
+  --bg:#150e13;--surface:#23151a;--surface-hover:#2c1a20;--ink:#fff3e5;
+  --muted:#d7c0b7;--accent:#e8a58e;--accent-strong:#f4cc99;--cool:#e8b8a9;--line:#edb9a330;
+  background:
+    radial-gradient(ellipse at 89% 9%,#672b3b4d,transparent 53%),
+    radial-gradient(ellipse at 3% 35%,#642b3336,transparent 35%),
+    radial-gradient(ellipse at 76% 72%,#552d242b,transparent 38%),
+    #150e13;
+  color:var(--expo-ink);
+}
+.portfolio-edition .site-header {background:#160e13e8;border-color:#e2aa8833}
+.portfolio-edition #system-field {
+  opacity:.84;
+  filter:grayscale(1) sepia(1) saturate(2.35) hue-rotate(318deg) brightness(1.6);
+}
+.portfolio-edition .astral-hero {
+  background:
+    radial-gradient(ellipse at 81% 38%,#8d3d4e96 0%,#53212c4d 35%,transparent 70%),
+    radial-gradient(ellipse at 6% 87%,#662a365e 0%,transparent 55%),
+    radial-gradient(ellipse at 49% 6%,#9d60433a 0%,transparent 50%),
+    linear-gradient(142deg,#170e16,#2b151e 66%,#170e14);
+  border-color:#edb9a32c;
+}
+.portfolio-edition .astral-hero::before {
+  display:block;content:"";pointer-events:none;position:absolute;inset:0;z-index:-3;
+  background:
+    radial-gradient(ellipse at 15% 15%,#a6495339 0%,transparent 55%),
+    radial-gradient(ellipse at 86% 73%,#bf675438 0%,transparent 54%);
+  opacity:.90;
+}
+.portfolio-edition #astral-field {
+  opacity:.98;
+  filter:grayscale(1) sepia(1) saturate(2.4) hue-rotate(320deg) brightness(1.58);
+}
+.portfolio-edition .astral-vignette {
+  opacity:.26;
+  background:linear-gradient(180deg,#180e1718,transparent 27%,transparent 78%,#180e1799),
+    radial-gradient(ellipse at 50% 50%,transparent 45%,#180e1755 100%);
+}
+.portfolio-edition .astral-hero .studio-portrait {
+  width:min(77%,840px);inset:auto -8% 0 auto;
+}
+.portfolio-edition .astral-hero .studio-portrait .hero-mark {
+  opacity:.54;
+  filter:grayscale(.38) sepia(.26) saturate(.85) brightness(1.13);
+  mask-image:linear-gradient(to right,transparent 0%,#000 27%,#000 83%,transparent 100%),linear-gradient(to bottom,transparent 0%,#000 12%,#000 84%,transparent 100%);
+  mask-composite:intersect;
+}
+.portfolio-edition .astral-hero .hero-core {
+  text-shadow:0 2px 12px #160b11f2,0 0 22px #180c12ec;
+}
+.portfolio-edition .astral-hero .hero-core h1 {color:#fff4e8}
+.portfolio-edition .astral-hero .hero-description {color:#eee1d7}
+.portfolio-edition .astral-hero .hero-kicker,.portfolio-edition .studio-byline {color:#f0c0ad}
+.portfolio-edition .astral-hero .hero-manifesto {color:#f5c79a}
+.portfolio-edition .astral-hero .studio-sigil {filter:drop-shadow(0 0 24px #dc86675e)}
+.portfolio-edition .astral-hero .studio-sigil::before {border-color:#e6aa9273}
+.portfolio-edition .astral-hero .studio-sigil::after {border-color:#bd736b70}
+.portfolio-edition .astral-hero .studio-sigil .eclipse-satellite {background:#ffccad;box-shadow:0 0 12px #ec8d79,0 0 22px #bc5b5c}
+.portfolio-edition .hero-route,.portfolio-edition .hero-route a {border-color:var(--expo-line)}
+.portfolio-edition .hero-route a:hover {background:#db8d7920}
+.portfolio-edition .studio-contact,.portfolio-edition .rho-exhibition-header .text-link {color:#e8b1a0!important}
+.portfolio-edition .astral-hero .hero-actions .button,.portfolio-edition .rho-feature-links .button {
+  background:#f2c291;border-color:#f3cea9;color:#261214;box-shadow:0 7px 25px #9a504526
+}
+.portfolio-edition .rho-observer-feature {
+  background:
+    radial-gradient(ellipse at 79% 47%,#82404a70,transparent 67%),
+    linear-gradient(130deg,#302029,#25171d 68%,#201419);
+  border:1px solid #e5ad984a;border-radius:56px 14px 56px 14px;
+  box-shadow:0 24px 80px #09050962;
+}
+.portfolio-edition .rho-diagram {filter:drop-shadow(0 0 15px #c973642b)}
+.portfolio-edition .rho-diagram stop[stop-color="#76e0cc"] {stop-color:#f0ac98}
+.portfolio-edition .rho-diagram stop[stop-color="#6fe4d0"] {stop-color:#e59e84}
+.portfolio-edition .rho-diagram g[stroke="#a7beb4"] {stroke:#d6a092}
+.portfolio-edition .rho-diagram g[stroke="#8bbeb1"] {stroke:#cfa394}
+.portfolio-edition .rho-diagram g[stroke="#90cebf"] {stroke:#d9aa98;fill:#2e1a21}
+.portfolio-edition .rho-diagram .rho-core-node circle {stroke:#efb8a5}
+.portfolio-edition .rho-diagram .rho-core-node circle:first-child {fill:#482633}
+.portfolio-edition .rho-diagram .rho-trace {filter:drop-shadow(0 0 5px #eeb4a4)}
+.portfolio-edition .rho-svg-label,.portfolio-edition .rho-diagram-heading,.portfolio-edition .rho-observer-figure figcaption {color:#f1d3c3;fill:#f6e5d8}
+.portfolio-edition .rho-kicker,.portfolio-edition .rho-tool-kind,.portfolio-edition .rho-exhibition .eyebrow {color:#efb9a9}
+.portfolio-edition .rho-indicator {background:#edb1a2;box-shadow:0 0 13px #d59684a0}
+.portfolio-edition .rho-tool .rho-mini {filter:drop-shadow(0 0 12px #d7928030)}
+.portfolio-edition .rho-mini .visual-track {stroke:#bd928e}
+.portfolio-edition .rho-mini .visual-node {fill:#37212a;stroke:#e9baaa}
+.portfolio-edition .rho-mini .visual-aqua {fill:#e8aa9a;stroke:#e8aa9a}
+.portfolio-edition .rho-mini .visual-path.alt {stroke:#e8aa9a;filter:drop-shadow(0 0 3px #e8aa9a99)}
+.portfolio-edition .rho-mini .visual-arrival {fill:#4b2a33;stroke:#f2c291}
+.portfolio-edition .rho-mini text {fill:#efd8cf}
+.portfolio-edition .rho-mini rect[fill="#8deedc"] {fill:#d49390}
+.portfolio-edition .rho-mini rect[fill="#8deedc25"] {fill:#a35b5c4d;stroke:#c5938d}
+.portfolio-edition .rho-project-link {color:#f0c1b0!important;border-color:#e5ad9866}
+.portfolio-edition .project.featured {background:linear-gradient(130deg,#53303a85,#27181f);border-color:#dba18f39}
+.portfolio-edition .studio-visual {background:radial-gradient(ellipse,#87424b47,#4624306e 35%,transparent 75%)}
+.portfolio-edition .studio-visual .visual-orbit {border-color:#edb6a057}
+.portfolio-edition :is(.project:not(.featured),.atlas-card,.source-note,.research-entry):hover {background:#bd7d6c0f;border-color:#e9ac8f62}
+.portfolio-edition .activity-section {background:linear-gradient(145deg,#3b25317d,#24171e);border-color:var(--expo-line)}
+.portfolio-edition :is(.filter,.atlas-filters button,.directory-tools input,.directory-tools select,.contact-links a) {background:#d3a0920e;border-color:var(--expo-line);color:var(--expo-ink)}
+.portfolio-edition :is(.directory-entry,.family-gate):hover {background:#d3a09210}
+.portfolio-edition :is(a,button,select,input):focus-visible {outline-color:#f5c995}
+@media(max-width:760px){
+ .portfolio-edition .astral-hero .studio-portrait {width:min(100%,530px);inset:auto -18% 2% auto}
+ .portfolio-edition .astral-hero .studio-portrait .hero-mark {opacity:.46}
+ .portfolio-edition #astral-field {opacity:.91}
+ .portfolio-edition #system-field {opacity:.73}
+ .portfolio-edition .rho-observer-feature {border-radius:30px 9px 30px 9px}
+}
+/* Editorial typography: the display face is locally bundled, never externally fetched. */
+.portfolio-edition .astral-hero .hero-core h1 {
+  font-family:"Instrument Serif",Georgia,serif;font-weight:400;
+  font-size:clamp(79px,10.9vw,148px);letter-spacing:-.047em;line-height:.93;
+}
+.portfolio-edition .rho-exhibition-header h2,.portfolio-edition .rho-proof-ledger h2,
+.portfolio-edition .rho-observer-copy h3,.portfolio-edition .rho-tool h3 {
+  font-family:"Instrument Serif",Georgia,serif;font-weight:400;letter-spacing:-.035em;
+}
+.portfolio-edition .rho-observer-copy h3 {font-size:clamp(48px,6.3vw,84px)}
+.portfolio-edition .rho-tool h3 {font-size:clamp(37px,4vw,56px)}
+.portfolio-edition .rho-tool h4,.portfolio-edition .rho-observer-copy h4 {
+  font-family:Geist,Inter,Arial,sans-serif;font-weight:500;letter-spacing:-.024em;
+}
+.portfolio-edition .hero-description,.portfolio-edition .rho-tool-copy>p,.portfolio-edition .rho-observer-copy>p {
+  font-size:clamp(15px,1.2vw,17px);line-height:1.8;
+}
+.portfolio-edition .rho-exhibition-header>p {font-size:16px;line-height:1.8}
+.portfolio-edition .rho-kicker,.portfolio-edition .rho-tool-kind,.portfolio-edition .hero-kicker,.portfolio-edition .studio-byline {
+  font-family:"JetBrains Mono",ui-monospace,monospace;font-weight:500;
+}
+html[lang=fa] .portfolio-edition .astral-hero .hero-core h1,
+html[lang=fa] .portfolio-edition :is(.rho-exhibition-header h2,.rho-proof-ledger h2,.hero-manifesto,.rho-tool h4,.rho-observer-copy h4,.rho-kicker,.rho-tool-kind,.hero-kicker,.studio-byline) {
+  font-family:Vazirmatn,Tahoma,sans-serif;letter-spacing:0;
+}
+html[lang=fa] .portfolio-edition .astral-hero .hero-core h1 {font-size:clamp(52px,7.8vw,99px);line-height:1.34;font-weight:550}
+html[lang=fa] .portfolio-edition :is(.rho-exhibition-header h2,.rho-proof-ledger h2) {line-height:1.5;font-weight:500}
+html[lang=fa] .portfolio-edition :is(.rho-observer-copy h3,.rho-tool h3) {font-family:"Instrument Serif",Georgia,serif;letter-spacing:-.025em}
+html[lang=fa] .portfolio-edition :is(.rho-tool-copy>p,.rho-observer-copy>p,.hero-description,.rho-exhibition-header>p){line-height:1.95}
+@media(max-width:760px){
+ .portfolio-edition .astral-hero .hero-core h1 {font-size:clamp(76px,14vw,113px)}
+ html[lang=fa] .portfolio-edition .astral-hero .hero-core h1 {font-size:clamp(54px,9vw,80px)}
+ .portfolio-edition .rho-observer-copy h3 {font-size:clamp(46px,9vw,74px)}
+ .portfolio-edition .rho-tool h3 {font-size:clamp(35px,7vw,50px)}
+}
