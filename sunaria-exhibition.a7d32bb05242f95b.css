@@ -1,0 +1,172 @@
+/* Sunaria / Artifacts edition — scoped to the two portfolio landing pages. */
+body.portfolio-edition{
+  --expo-ink:#f6f3e8;--expo-muted:#bdcbd0;--expo-metal:#f5d3a1;
+  --expo-aqua:#a6e4d5;--expo-line:#c6dfda27;--expo-panel:#101c22;
+  background:radial-gradient(ellipse at 84% 4%,#1a393b5c,transparent 40%),radial-gradient(ellipse at 5% 29%,#36291f33,transparent 31%),#0b1217;
+  color:var(--expo-ink)
+}
+.portfolio-edition #system-field{opacity:.19;filter:saturate(.45)}
+.portfolio-edition .site-header{background:#0b1217ef;border-color:var(--expo-line)}
+.portfolio-edition .site-header .header-inner{min-height:64px!important}
+.portfolio-edition .site-header .desktop-nav a{font-size:12px;letter-spacing:.04em}
+.portfolio-edition .site-header .brand{font-size:29px}
+.portfolio-edition .site-header .locale-switch,.portfolio-edition .site-header .menu-toggle{min-height:44px;min-width:44px}
+.portfolio-edition .astral-hero{
+  background:radial-gradient(ellipse at 62% 15%,#1b383a88,transparent 60%),radial-gradient(ellipse at 98% 72%,#523c2855,transparent 53%),linear-gradient(155deg,#0a1519,#0f1c23 70%,#0b1217);
+  border-bottom:1px solid var(--expo-line);
+}
+.portfolio-edition #astral-field{opacity:.38;filter:saturate(.55)}
+.portfolio-edition .astral-vignette{opacity:.44}
+.portfolio-edition .astral-hero .hero-stage{padding:clamp(24px,3vw,44px) 0 0;grid-template-rows:auto auto auto auto;position:relative;min-height:0}
+.portfolio-edition .astral-hero .studio-sigil{
+  width:clamp(118px,13vw,178px);margin:0 0 5px;filter:drop-shadow(0 0 20px #edd19935)
+}
+.portfolio-edition .astral-hero .studio-sigil img{opacity:.92}
+.portfolio-edition .astral-hero .studio-sigil .eclipse-satellite{opacity:.62}
+.portfolio-edition .astral-hero .studio-portrait{
+  width:min(68%,770px);inset:auto -6% 1% auto;max-width:none;z-index:-1
+}
+.portfolio-edition .astral-hero .studio-portrait .hero-mark{
+  opacity:.30;filter:brightness(1.28) saturate(.63);
+  mask-image:linear-gradient(to right,transparent 0%,#000 24%,#000 78%,transparent 100%),linear-gradient(to bottom,transparent 0%,#000 12%,#000 78%,transparent 100%);
+  mask-composite:intersect
+}
+.portfolio-edition .astral-hero .hero-core,
+html[lang=fa] .portfolio-edition .astral-hero .hero-core{padding:0 0 clamp(26px,3vw,43px);max-width:780px}
+.portfolio-edition .astral-hero .hero-kicker{margin-bottom:9px;color:var(--expo-aqua);font-size:11px;letter-spacing:.15em}
+.portfolio-edition .astral-hero .hero-core h1{font-size:clamp(62px,8.6vw,119px);line-height:.98;letter-spacing:-.06em;margin:0;color:var(--expo-ink)}
+.portfolio-edition .studio-byline{margin:10px 0 0;color:var(--expo-aqua);letter-spacing:.13em}
+.portfolio-edition .astral-hero .hero-manifesto{
+  margin:16px 0 9px;font-size:clamp(25px,3.3vw,44px);line-height:1.2;color:var(--expo-metal)
+}
+.portfolio-edition .astral-hero .hero-description{max-width:540px;font-size:15px;line-height:1.75;color:var(--expo-muted)}
+.portfolio-edition .astral-hero .hero-domains{margin-top:15px}
+.portfolio-edition .astral-hero .hero-actions{margin-top:21px}
+.portfolio-edition .astral-hero .hero-actions .button,.portfolio-edition .rho-feature-links .button{
+ background:var(--expo-metal);border:1px solid var(--expo-metal);color:#142026;border-radius:99px;min-height:46px;padding-inline:20px;box-shadow:none
+}
+.portfolio-edition .astral-hero .hero-actions .button:hover,.portfolio-edition .rho-feature-links .button:hover{background:#fff1d3;border-color:#fff1d3;color:#172024}
+.portfolio-edition .hero-route{border-color:var(--expo-line)}
+.portfolio-edition .hero-route a{min-height:54px;padding:10px 19px}
+.portfolio-edition .hero-route a:hover{background:#a6e4d50a}
+.portfolio-edition .studio-motion-toggle{position:absolute;top:12px;inset-inline-end:0;grid-row:auto;align-self:start;justify-self:end;min-height:44px;z-index:5;font-size:11px}
+.portfolio-edition .hero-scroll{display:none}
+html[lang=fa] .portfolio-edition .astral-hero .hero-core h1{
+ font-family:Vazirmatn,Tahoma,sans-serif;letter-spacing:-.03em;font-size:clamp(53px,7.3vw,91px);line-height:1.26
+}
+html[lang=fa] .portfolio-edition .astral-hero .hero-manifesto{font-family:Vazirmatn,Tahoma,sans-serif;letter-spacing:0;font-size:clamp(26px,3.3vw,41px);line-height:1.52}
+html[lang=fa] .portfolio-edition .astral-hero .hero-description{line-height:1.95}
+html[lang=fa] .portfolio-edition .studio-byline,html[lang=fa] .portfolio-edition .astral-hero .hero-kicker{letter-spacing:0}
+.portfolio-edition .rho-exhibition{padding-block:clamp(45px,5.2vw,76px) 12px}
+.rho-exhibition-header{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,.8fr);align-items:end;gap:clamp(18px,5vw,70px);border-bottom:1px solid var(--expo-line);padding-bottom:24px;margin-bottom:26px}
+.rho-exhibition-header h2{font:400 clamp(39px,5.6vw,72px)/1.03 var(--serif);letter-spacing:-.045em;max-width:18ch;margin:0;color:var(--expo-ink)}
+.rho-exhibition-header>p{font-size:15px;line-height:1.75;color:var(--expo-muted);margin:0;max-width:45ch}
+.rho-exhibition-header .text-link{display:inline-flex;color:var(--expo-aqua);font-size:13px;margin-top:9px}
+.rho-exhibition .eyebrow{color:var(--expo-aqua);letter-spacing:.12em}
+.rho-observer-feature{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.03fr);align-items:center;gap:clamp(20px,4.3vw,66px);position:relative;isolation:isolate;margin:0 0 38px;padding:clamp(25px,4.8vw,61px);border:1px solid #a6e4d535;border-radius:clamp(25px,4vw,54px) 13px clamp(25px,4vw,54px) 13px;background:radial-gradient(ellipse at 93% 12%,#234e4e55,transparent 58%),linear-gradient(155deg,#14252a,#0d171d);overflow:hidden}
+.rho-observer-copy{min-width:0}
+.rho-kicker{display:flex;align-items:center;flex-wrap:wrap;gap:8px 12px;color:#a8d7d0;font:10px/1.5 var(--mono);letter-spacing:.12em}
+.rho-indicator{width:7px;height:7px;border-radius:50%;background:#a6e4d5;box-shadow:0 0 12px #a6e4d566}
+.rho-kicker span:last-child{margin-inline-start:auto;color:#d8b58b}
+.rho-observer-copy h3{font:400 clamp(43px,5.5vw,78px)/1.02 var(--serif);letter-spacing:-.054em;color:var(--expo-ink);margin:18px 0 12px;text-align:start}
+.rho-observer-copy h4{font-size:clamp(20px,2.4vw,31px);font-weight:500;color:var(--expo-aqua);line-height:1.25;margin:0 0 13px;letter-spacing:-.03em}
+.rho-observer-copy>p,.rho-note p{font-size:15px;line-height:1.8;color:var(--expo-muted);margin:0}
+.rho-feature-links{display:flex;align-items:center;flex-wrap:wrap;gap:9px 17px;margin-top:25px}
+.rho-feature-links a{font-size:12px;min-height:44px;display:inline-flex;align-items:center;color:var(--expo-aqua)}
+.rho-note{position:relative;border-inline-start:2px solid #e8c09690;padding:13px 0 0 17px;margin-top:26px}
+.rho-note>span{font:10px/1.5 var(--mono);letter-spacing:.09em;color:var(--expo-metal)}
+.rho-note p{font-size:13px;line-height:1.65;margin:6px 0 3px}
+.rho-note a{font-size:12px;min-height:44px;display:inline-flex;align-items:center;color:var(--expo-metal)}
+.rho-observer-figure{position:relative;display:grid;grid-template-columns:minmax(0,1fr);gap:10px;margin:0;min-width:0;overflow:hidden}
+.rho-diagram-heading,.rho-observer-figure figcaption{font:10px/1.6 var(--mono);letter-spacing:.09em;color:#a8c5c7;display:flex;justify-content:space-between;gap:10px}
+.rho-observer-figure figcaption{justify-content:center;text-align:center;color:var(--expo-aqua);letter-spacing:.045em}
+.rho-diagram{display:block;width:100%;height:auto;max-height:390px;overflow:visible}
+.rho-svg-label{font:9px var(--mono);text-anchor:middle;fill:#d9edeb;letter-spacing:.04em}
+.rho-trace{stroke-dasharray:12 88;stroke-dashoffset:0;opacity:.85}
+.rho-observer-figure.rho-moving .rho-trace{animation:rho-witness-flow 6s cubic-bezier(.45,0,.25,1) infinite}
+.rho-observer-figure.rho-moving .rho-core-node{transform-origin:241px 150px;animation:rho-witness-arrive 6s ease infinite}
+@keyframes rho-witness-flow{0%{stroke-dashoffset:112;opacity:0}12%{opacity:1}78%{stroke-dashoffset:0;opacity:1}89%,100%{opacity:0;stroke-dashoffset:-11}}
+@keyframes rho-witness-arrive{0%,33%,100%{transform:scale(1)}42%,50%{transform:scale(1.08)}65%{transform:scale(1)}}
+.rho-tool-heading{display:flex;align-items:center;justify-content:space-between;gap:12px 22px;margin-bottom:14px;flex-wrap:wrap}
+.rho-tool-heading>p{margin:0;color:var(--expo-muted);font-size:13px}
+.rho-tool-list{border-block-start:1px solid var(--expo-line);display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 48px}
+.rho-tool{display:grid;grid-template-columns:1fr auto;gap:11px 8px;border-block-end:1px solid var(--expo-line);min-width:0;padding:24px 0 20px;transition:background .3s}
+.rho-tool-kind{grid-column:1/-1;display:flex;align-items:center;justify-content:space-between;color:var(--expo-aqua);font:10px/1.6 var(--mono);text-transform:uppercase;letter-spacing:.10em}
+.rho-mini{width:42px;height:24px;color:var(--expo-metal);transition:transform .28s ease}
+.rho-tool:hover .rho-mini{transform:translateY(-2px)}
+.rho-tool-copy{grid-column:1/-1}
+.rho-tool h3{font:400 35px/1.1 var(--serif);color:var(--expo-ink);margin:0 0 9px;letter-spacing:-.035em;text-align:start}
+.rho-tool h4{font-weight:550;font-size:17px;line-height:1.35;color:var(--expo-metal);margin:0 0 6px}
+.rho-tool p{font-size:14px;line-height:1.72;max-width:53ch;color:var(--expo-muted);margin:0}
+.rho-tool-links{grid-column:1/-1;display:flex;align-items:center;gap:17px;flex-wrap:wrap}
+.rho-tool-links a{min-height:44px;display:inline-flex;align-items:center;gap:5px;font-size:13px;color:var(--expo-muted)}
+.rho-project-link{color:var(--expo-aqua)!important;font-weight:550;border-bottom:1px solid #a6e4d555;padding:3px 0;text-decoration:none}
+.rho-project-link:hover,.rho-tool-links .text-link:hover{color:var(--expo-metal)!important}
+.rho-entering{animation:rho-rise .65s cubic-bezier(.18,.8,.2,1) both}
+@keyframes rho-rise{from{opacity:.65;transform:translateY(14px)}to{opacity:1;transform:none}}
+.rho-proof-ledger{display:grid;grid-template-columns:1fr auto;align-items:center;gap:20px 35px;padding:clamp(24px,4vw,48px) 0;border-block:1px solid var(--expo-line)}
+.rho-proof-ledger h2{font:400 clamp(32px,4.8vw,56px)/1.04 var(--serif);letter-spacing:-.03em;margin:0 0 12px;color:var(--expo-ink)}
+.rho-proof-ledger p:not(.eyebrow){margin:0;max-width:62ch;color:var(--expo-muted);font-size:14px;line-height:1.75}
+.rho-ledger-links{display:flex;flex-direction:column;align-items:flex-start;gap:2px}
+.rho-ledger-links>a{min-height:44px;display:inline-flex;align-items:center;color:var(--expo-aqua)}
+.portfolio-edition .metrics-section{padding-block:25px;border:0}
+.portfolio-edition #work{padding-top:clamp(50px,5vw,80px)}
+.portfolio-edition .section:not(.atlas-section){padding-block-start:clamp(43px,5.5vw,84px)}
+.portfolio-edition .section-heading h2,.portfolio-edition .metrics-heading h2{font-size:clamp(33px,4.1vw,58px)}
+.portfolio-edition .section-heading>p,.portfolio-edition .project-description,.portfolio-edition .source-note p{color:var(--expo-muted)}
+.portfolio-edition .project.featured{background:linear-gradient(150deg,#1930358c,#111c23cc);border-radius:30px 9px 30px 9px;border-color:var(--expo-line)}
+.portfolio-edition .source-note,.portfolio-edition .atlas-card,.portfolio-edition .project:not(.featured){border-color:var(--expo-line)}
+.portfolio-edition .contact-links a{min-height:48px}
+html[lang=fa] .rho-exhibition-header h2,html[lang=fa] .rho-proof-ledger h2{font-family:Vazirmatn,Tahoma,sans-serif;line-height:1.52;letter-spacing:-.025em;max-width:unset}
+html[lang=fa] .rho-observer-copy h4,html[lang=fa] .rho-tool h4{line-height:1.64;letter-spacing:0}
+html[lang=fa] .rho-observer-copy h3,html[lang=fa] .rho-tool h3{text-align:right}
+html[lang=fa] .rho-svg-label,html[lang=fa] .rho-note>span,html[lang=fa] .rho-tool-kind,html[lang=fa] .rho-kicker,html[lang=fa] .rho-exhibition .eyebrow{font-family:Vazirmatn,Tahoma,sans-serif;letter-spacing:0}
+html[lang=fa] .rho-note{padding-inline:15px 0}
+html[lang=fa] .rho-note p,html[lang=fa] .rho-tool p,html[lang=fa] .rho-exhibition-header>p,html[lang=fa] .rho-observer-copy>p{line-height:1.95}
+@media(max-width:880px){
+ .rho-observer-feature{grid-template-columns:1fr;gap:18px}
+ .rho-observer-figure{width:min(100%,540px);justify-self:center}
+ .rho-observer-copy h3{font-size:clamp(44px,8.8vw,73px)}
+ .rho-tool-list{gap:0 30px}
+}
+@media(max-width:760px){
+ .portfolio-edition .astral-hero .hero-stage{padding:22px 0 0}
+ .portfolio-edition .astral-hero .studio-sigil{width:clamp(105px,24vw,153px);margin-bottom:8px}
+ .portfolio-edition .astral-hero .studio-portrait{width:min(92%,490px);inset:auto -16% 8% auto}
+ .portfolio-edition .astral-hero .studio-portrait .hero-mark{opacity:.25}
+ .portfolio-edition .astral-hero .hero-core h1{font-size:clamp(62px,12vw,90px)}
+ .portfolio-edition .astral-hero .hero-manifesto{font-size:clamp(23px,5.8vw,34px);line-height:1.2;margin:14px 0 9px}
+ .portfolio-edition .astral-hero .hero-description{font-size:14px}
+ .portfolio-edition .hero-route a,.portfolio-edition .hero-route a:first-child{min-height:59px;padding-inline:8px}
+ .portfolio-edition .hero-route strong{font-size:10px}
+ .portfolio-edition .studio-motion-toggle{top:5px;font-size:10px;min-height:44px}
+ .rho-exhibition-header{grid-template-columns:1fr;gap:14px}
+ .rho-exhibition-header h2{font-size:clamp(40px,9vw,60px)}
+ .rho-proof-ledger{grid-template-columns:1fr}
+ .rho-ledger-links{flex-direction:row;flex-wrap:wrap;gap:8px 18px}
+}
+@media(max-width:470px){
+ .rho-tool-list{grid-template-columns:1fr;gap:0}
+ .rho-observer-feature{border-radius:24px 9px 24px 9px;padding:23px 17px 21px}
+ .rho-kicker{gap:7px;letter-spacing:.03em}
+ .rho-observer-copy h3{font-size:42px}
+ .rho-observer-copy h4{font-size:21px}
+ .rho-diagram-heading,.rho-observer-figure figcaption{font-size:9px;letter-spacing:0}
+ .rho-observer-copy>p,.rho-exhibition-header>p{font-size:14px}
+ .rho-feature-links a{font-size:12px}
+ .rho-tool-links a{font-size:13px}
+ .rho-proof-ledger p:not(.eyebrow){font-size:13px}
+ .portfolio-edition .astral-hero .hero-kicker{font-size:9px}
+}
+@media(max-width:360px){
+ .portfolio-edition .astral-hero .hero-core h1{font-size:59px}
+ html[lang=fa] .portfolio-edition .astral-hero .hero-core h1{font-size:51px}
+ .portfolio-edition .studio-motion-toggle{position:static;grid-row:4;justify-self:end}
+ .rho-observer-feature{padding-inline:12px}
+}
+@media(prefers-reduced-motion:reduce){
+ .portfolio-edition .rho-observer-figure *, .portfolio-edition .rho-entering,.portfolio-edition .rho-mini{animation:none!important;transition:none!important}
+ .rho-trace{stroke-dasharray:none!important;opacity:.45!important}
+}
+html[data-motion=paused] .rho-trace{stroke-dasharray:none;opacity:.45}
+html[data-motion=paused] .rho-core-node,html[data-motion=paused] .rho-trace{animation:none}
