@@ -1,0 +1,58 @@
+/* Crimson / coral / copper — color only. Keep glass, type, geometry, and motion controls. */
+body.portfolio-edition {
+ --expo-metal:#f3bc87;--expo-aqua:#f2a1a2;--expo-line:#ee9e972f;
+ --studio-metal:#f3bc87;--studio-sage:#efa195;--studio-dim:#dca9a2;--studio-hair:#e7a9a330;--studio-floor:#170d17;
+ --accent:#ec927f;--accent-strong:#f8c28e;--cool:#efa39c;
+ background:radial-gradient(ellipse at 88% 11%,#8b193e52,transparent 51%),radial-gradient(ellipse at 4% 38%,#74152d42,transparent 43%),radial-gradient(ellipse at 83% 73%,#5723352e,transparent 40%),#170d17;
+}
+.portfolio-edition .site-header{background:#170d17eb;border-color:#eb9b9030}
+.portfolio-edition .astral-hero{
+ background:radial-gradient(ellipse at 81% 38%,#a7294b99 0%,#65213d55 35%,transparent 70%),radial-gradient(ellipse at 6% 87%,#851f3c65 0%,transparent 55%),radial-gradient(ellipse at 49% 6%,#b56a4f38 0%,transparent 50%),linear-gradient(142deg,#190d17,#341323 66%,#180d16);
+ border-color:#f2aa9a32
+}
+.portfolio-edition .astral-hero::before{background:radial-gradient(ellipse at 15% 15%,#bd405b39 0%,transparent 55%),radial-gradient(ellipse at 86% 73%,#d26b6338 0%,transparent 54%)}
+.portfolio-edition .astral-hero .hero-kicker,.portfolio-edition .studio-byline{color:#f2aaa9}
+.portfolio-edition .astral-hero .hero-manifesto{color:#f6c38f}
+.portfolio-edition .astral-hero .studio-sigil{filter:drop-shadow(0 0 24px #e86b725e)}
+.portfolio-edition .astral-hero .studio-sigil::before{border-color:#ec998a73}
+.portfolio-edition .astral-hero .studio-sigil::after{border-color:#da687370}
+/* Orbit spans stay transparent; only the existing 5px/3px dots are colored. */
+.portfolio-edition .astral-hero .studio-sigil .eclipse-satellite{background:transparent;box-shadow:none}
+.portfolio-edition .astral-hero .studio-sigil .eclipse-satellite::after{background:#ffcfac;box-shadow:0 0 11px #ee9b7a}
+.portfolio-edition .astral-hero .studio-sigil .eclipse-satellite.satellite-outer::after{background:#f29193;box-shadow:0 0 9px #e85970}
+.portfolio-edition :is(.rho-observer-feature,.project.featured,.activity-section){
+ background:linear-gradient(125deg,rgba(66,20,38,.17),rgba(82,23,46,.11) 48%,rgba(45,14,28,.07));
+ border-color:rgba(240,166,151,.46)
+}
+.portfolio-edition .rho-project-link{color:#f3a9a5!important;border-color:#ed9b9366}
+.portfolio-edition .rho-exhibition-header .text-link,.portfolio-edition .studio-contact{color:#f1a5a5!important}
+.portfolio-edition .rho-tool-kind,.portfolio-edition .rho-kicker,.portfolio-edition .rho-exhibition .eyebrow{color:#f2a5a5}
+.portfolio-edition .rho-diagram stop[stop-color="#76e0cc"]{stop-color:#f29395}
+.portfolio-edition .rho-diagram stop[stop-color="#6fe4d0"]{stop-color:#e85970}
+.portfolio-edition .rho-diagram g[stroke="#a7beb4"]{stroke:#dd969e}
+.portfolio-edition .rho-diagram g[stroke="#8bbeb1"]{stroke:#e19aa0}
+.portfolio-edition .rho-diagram g[stroke="#90cebf"]{stroke:#eeaeb0;fill:#381a2b}
+.portfolio-edition .rho-diagram .rho-core-node circle{stroke:#f2aaa8}
+.portfolio-edition .rho-diagram .rho-core-node circle:first-child{fill:#542438}
+.portfolio-edition .rho-diagram .rho-trace{filter:drop-shadow(0 0 5px #f27988)}
+.portfolio-edition .rho-mini .visual-track{stroke:#c5969d}
+.portfolio-edition .rho-mini .visual-node{fill:#391a2d;stroke:#e9aaa8}
+.portfolio-edition .rho-mini .visual-aqua{fill:#f29193;stroke:#f29193}
+.portfolio-edition .rho-mini .visual-path.alt{stroke:#f29193;filter:drop-shadow(0 0 3px #e8597099)}
+.portfolio-edition .rho-mini .visual-arrival{fill:#4d2135;stroke:#f3bc87}
+.portfolio-edition .rho-mini rect[fill="#8deedc"]{fill:#df858e}
+.portfolio-edition .rho-mini rect[fill="#8deedc25"]{fill:#9c425a4d;stroke:#d08d98}
+.portfolio-edition .studio-visual{background:radial-gradient(ellipse,#97385245,#51223a6c 35%,transparent 75%)}
+.portfolio-edition .studio-visual .visual-orbit{border-color:#e8a6a457}
+.portfolio-edition .verity-stream .stream-cool,.portfolio-edition .verity-stream .stream-ring.stream-cool{stroke:#f29193}
+/* Renderer now emits true warm RGB directly; do not wash out these colors. */
+.portfolio-edition #system-field,.portfolio-edition #astral-field{filter:none}
+/* No status, alert, badge, error, success or validation palette is changed. */
+
+/* The remaining legacy gallery surfaces and ornaments are decorative, not statuses. */
+.portfolio-edition :is(.project:not(.featured),.atlas-card,.source-note,.research-entry){background:linear-gradient(145deg,rgba(70,22,40,.14),rgba(29,12,22,.08));border-color:var(--expo-line)}
+.portfolio-edition :is(.project:not(.featured),.atlas-card,.source-note,.research-entry):hover{background:rgba(241,145,147,.045);border-color:#f2919363}
+.portfolio-edition .family-gate::after,.portfolio-edition .atlas-card::after{background:#f29193;box-shadow:0 0 12px #e8597060}
+.portfolio-edition .family-network span:nth-child(3){border-color:#f29193}
+.portfolio-edition .atlas-metrics,.portfolio-edition .family-node-meta{color:#dba9a6}
+.portfolio-edition .studio-visual .orbit-inner{border-color:#f2919357}
