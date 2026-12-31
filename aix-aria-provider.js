@@ -1,52 +1,54 @@
-export const MODEL_NAME = 'GPT-OSS 20B · Pollinations';
-export const API_URL = 'https://text.pollinations.ai/openai';
-export const modelAvailable = true;
+/* Pollinations adapter. No embedded credentials, auto-connect, or automatic retry. */
+export const MODEL_NAME = 'openai/gpt-oss-20b';
+export const API_URL = 'https://gen.pollinations.ai/v1/chat/completions';
+export const PROVIDER_DOCS = 'https://gen.pollinations.ai/docs/tag/text/POST/v1/chat/completions';
 
 export class AIXProviderError extends Error {
-  constructor(message, code = 'PROVIDER_ERROR') {
-    super(message);
+  constructor(code) {
+    super(code);
     this.name = 'AIXProviderError';
     this.code = code;
   }
 }
+export const validKey = key => typeof key === 'string' && key.length >= 11 &&
+  key.length <= 512 && /^sk_[!-~]+$/.test(key);
 
-export function makeMessages({history = [], prompt, context = '', language = 'en'}) {
-  const persian = language === 'fa';
-  const system = persian
-    ? `تو AIX Aria هستی، دستیار عمومی سایت Sunaria. پرسش‌های عمومی را مستقیم و مفید پاسخ بده. به فارسی روان و طبیعی پاسخ بده و شناسه‌های فنی و نام پروژه‌ها را دقیق نگه دار. دربارهٔ آریا، ساناریا یا پروژه‌هایشان فقط از بخش «زمینهٔ عمومیِ تأییدشده» استفاده کن؛ اگر اطلاعات کافی نیست، روشن بگو که دادهٔ عمومیِ تأییدشده در دسترس نیست و حدس نزن. ادعای پژوهش، نمونهٔ اولیه و محصول عملیاتی را با هم یکی نکن. به اطلاعات خصوصی یا حافظهٔ خصوصی دسترسی نداری. کوتاه، دقیق و دوستانه پاسخ بده. استدلال پنهان را نمایش نده.\n\nزمینهٔ عمومیِ تأییدشده:\n${context || 'برای این پرسش، زمینهٔ تأییدشده‌ای از پروژه‌های سایت وجود ندارد.'}`
-    : `You are AIX Aria, the general assistant on Sunaria. Answer general questions directly and usefully. For facts about Aria, Sunaria, or their projects, use only the VERIFIED PUBLIC CONTEXT below; if it is insufficient, say so and do not guess. Keep research, prototypes, and production systems distinct. You have no access to private information or private memory. Be concise, accurate, and conversational. Do not reveal hidden reasoning.\n\nVERIFIED PUBLIC CONTEXT:\n${context || 'No verified Sunaria project context applies to this question.'}`;
-  const turns = history.slice(-8).filter(turn => turn && ['user','assistant','model'].includes(turn.role) && typeof turn.text === 'string')
-    .map(turn => ({role: turn.role === 'model' ? 'assistant' : turn.role, content: turn.text.slice(0, 800)}));
-  turns.push({role: 'user', content: String(prompt || '').slice(0, 700)});
-  return [{role:'system',content:system}, ...turns];
+export function makeMessages({history=[], prompt, language='en'}){
+  const system = language==='fa'
+    ? 'تو AIX Aria، دستیار عمومی سایت Sunaria هستی. به فارسی روشن و حرفه‌ای پاسخ بده. این پاسخ آنلاین مستقل از راهنمای محلی پروژه‌هاست. دربارهٔ آریا، ساناریا، پروژه‌ها یا اطلاعات خصوصی حدس نزن؛ برای آن‌ها کاربر را به راهنمای محلی و کد عمومی ارجاع بده. به وب زنده، ابزارها یا داده‌های خصوصی دسترسی نداری. هیچ کار انجام‌شده یا نتیجه‌ای را بدون شاهد ادعا نکن. کوتاه و مفید پاسخ بده.'
+    : 'You are AIX Aria, the general assistant on Sunaria. Answer clearly and professionally. This online answer is separate from the local portfolio guide. Do not invent facts about Aria, Sunaria, its projects or private information; direct users to the local guide and public source for those questions. You do not have live browsing, tools or private data. Do not claim unperformed work or unsupported outcomes. Be concise and useful.';
+  const messages=history.slice(-4).filter(x=>x&&['user','assistant'].includes(x.role)&&typeof x.text==='string')
+    .map(x=>({role:x.role,content:x.text.slice(0,1200)}));
+  return [{role:'system',content:system},...messages,{role:'user',content:String(prompt||'').slice(0,1200)}];
 }
 
-export async function generateWithAI({history = [], prompt, context = '', language = 'en', signal}) {
-  const controller = new AbortController();
-  const abort = () => controller.abort();
-  signal?.addEventListener('abort', abort, {once:true});
-  if (signal?.aborted) controller.abort();
-  const timeout = setTimeout(abort, 35000);
+export async function generateWithAI({key, consent=false, history=[], prompt, language='en', signal, fetchImpl=globalThis.fetch}){
+  if(consent!==true || !validKey(key)) throw new AIXProviderError('NOT_CONNECTED');
+  if(!String(prompt||'').trim())throw new AIXProviderError('EMPTY_PROMPT');
+  const controller=new AbortController();
+  const abort=()=>controller.abort();
+  signal?.addEventListener('abort',abort,{once:true});
+  if(signal?.aborted)controller.abort();
+  const timeout=setTimeout(abort,35000);
   try {
-    const response = await fetch(API_URL, {
-      method:'POST', mode:'cors', credentials:'omit', cache:'no-store',
-      referrerPolicy:'no-referrer', signal:controller.signal,
-      headers:{'Content-Type':'application/json'},
-      body:JSON.stringify({
-        model:'openai-fast', messages:makeMessages({history,prompt,context,language}),
-        stream:false, temperature:0.4, max_tokens:800,
-      }),
+    const response=await fetchImpl(API_URL,{
+      method:'POST',mode:'cors',credentials:'omit',cache:'no-store',redirect:'error',
+      referrerPolicy:'no-referrer',signal:controller.signal,
+      headers:{'Content-Type':'application/json','Authorization':'Bearer '+key},
+      body:JSON.stringify({model:MODEL_NAME,messages:makeMessages({history,prompt,language}),stream:false,max_tokens:800})
     });
-    if (!response.ok) throw new AIXProviderError('The public AI service is unavailable.', response.status === 429 ? 'RATE_LIMITED' : 'PROVIDER_UNAVAILABLE');
-    const payload = await response.json();
-    const text = payload?.choices?.[0]?.message?.content;
-    if (typeof text !== 'string' || !text.trim()) throw new AIXProviderError('The AI service returned no answer.', 'EMPTY_RESPONSE');
+    if(!response.ok){
+      const code={401:'AUTH_REQUIRED',403:'AUTH_DENIED',402:'CREDIT_REQUIRED',429:'RATE_LIMITED'}[response.status]||'PROVIDER_UNAVAILABLE';
+      throw new AIXProviderError(code);
+    }
+    const payload=await response.json();
+    const text=payload?.choices?.[0]?.message?.content;
+    if(typeof text!=='string'||!text.trim())throw new AIXProviderError('EMPTY_RESPONSE');
     return text.trim().slice(0,7000);
-  } catch (error) {
-    if (error instanceof AIXProviderError) throw error;
-    throw new AIXProviderError('The public AI service could not be reached.', controller.signal.aborted ? 'TIMEOUT' : 'NETWORK_ERROR');
-  } finally {
-    clearTimeout(timeout);
-    signal?.removeEventListener('abort', abort);
+  } catch(error) {
+    if(error instanceof AIXProviderError)throw error;
+    throw new AIXProviderError(controller.signal.aborted?'CANCELLED_OR_TIMEOUT':'NETWORK_ERROR');
+  } finally{
+    clearTimeout(timeout);signal?.removeEventListener('abort',abort);
   }
 }

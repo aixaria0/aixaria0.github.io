@@ -1,0 +1,115 @@
+/* Sunaria / illuminated systems. Existing content and links remain intact. */
+body.portfolio-edition {
+  --expo-ink:#fff8ed;--expo-muted:#c9d1df;--expo-metal:#f4cc8f;--expo-aqua:#8deedc;
+  --expo-line:#c5cbe431;--expo-panel:#101a30;
+  background:radial-gradient(ellipse at 91% 5%,#2337537d,transparent 42%),radial-gradient(ellipse at 4% 33%,#684a2629,transparent 34%),#090f1d;
+}
+.portfolio-edition .site-header {background:#09101ef2;backdrop-filter:blur(16px);border-color:#a4b9d52b}
+.portfolio-edition .site-header .brand {font-weight:650;letter-spacing:-.065em}
+.portfolio-edition #system-field {opacity:.37;filter:saturate(.82)}
+.portfolio-edition .astral-hero {
+  background:radial-gradient(ellipse at 72% 35%,#1e395b9c,transparent 64%),radial-gradient(ellipse at 96% 85%,#815b3547,transparent 60%),linear-gradient(150deg,#080e1b,#141b32 73%,#0a101c)
+}
+.portfolio-edition #astral-field {opacity:.60;filter:saturate(.92)}
+.portfolio-edition .astral-vignette {opacity:.33}
+.portfolio-edition .astral-hero .studio-portrait {width:min(74%,810px);max-width:none;inset:auto -7% 0 auto}
+.portfolio-edition .astral-hero .studio-portrait .hero-mark {
+  opacity:.47;filter:brightness(1.18) saturate(.78);
+  mask-image:linear-gradient(to right,transparent 0%,#000 30%,#000 85%,transparent 100%),linear-gradient(to bottom,transparent 0%,#000 15%,#000 82%,transparent 100%);
+  mask-composite:intersect;
+}
+.portfolio-edition .astral-hero .hero-core {text-shadow:0 2px 25px #080e1bf0,0 0 13px #080e1bf5}
+.portfolio-edition .astral-hero .studio-sigil {width:clamp(125px,14vw,188px);filter:drop-shadow(0 0 23px #f2ca824d)}
+.portfolio-edition .astral-hero .studio-sigil img {opacity:1}
+.portfolio-edition .astral-hero .studio-sigil .eclipse-satellite {opacity:.92}
+.portfolio-edition .astral-hero .hero-core h1 {letter-spacing:-.067em;font-weight:520;font-feature-settings:"ss01" on;color:var(--expo-ink)}
+.portfolio-edition .astral-hero .hero-manifesto {font-family:var(--serif);font-style:italic;font-size:clamp(29px,4.1vw,56px);line-height:1.14}
+.portfolio-edition .hero-kicker,.portfolio-edition .studio-byline,.portfolio-edition .rho-kicker,.portfolio-edition .rho-tool-kind,.portfolio-edition .rho-note>span {font-family:var(--mono);letter-spacing:.12em}
+.portfolio-edition .hero-description {color:#e2e7f0}
+.portfolio-edition .hero-route a {border-color:var(--expo-line)}
+.portfolio-edition .hero-route strong {font-size:13px}
+.portfolio-edition .hero-route a:hover {background:#f4cc8f0d}
+.portfolio-edition .rho-exhibition-header h2,.portfolio-edition .rho-proof-ledger h2 {
+  font-family:var(--sans);font-weight:440;letter-spacing:-.063em;line-height:1.04;max-width:19ch
+}
+.portfolio-edition .rho-observer-feature {
+  background:radial-gradient(ellipse at 75% 45%,#22485375,transparent 66%),linear-gradient(130deg,#172136,#111b2b 70%,#0d1829);
+  border:1px solid #8deedc53;border-radius:56px 14px 56px 14px;
+  box-shadow:0 26px 70px #0000002b;gap:clamp(20px,3.2vw,54px)
+}
+.portfolio-edition .rho-observer-copy h3,.portfolio-edition .rho-tool h3 {
+  font-family:var(--sans);font-weight:540;letter-spacing:-.064em;line-height:1.06
+}
+.portfolio-edition .rho-observer-copy h4,.portfolio-edition .rho-tool h4 {font-weight:520;letter-spacing:-.029em;line-height:1.4}
+.portfolio-edition .rho-observer-figure {overflow:visible}
+.portfolio-edition .rho-diagram {max-height:none;filter:drop-shadow(0 0 13px #8deedc13)}
+.portfolio-edition .rho-diagram .rho-trace {stroke-width:4.4;filter:drop-shadow(0 0 4px #8deedc)}
+.portfolio-edition .rho-diagram g[stroke-opacity] {stroke-opacity:.43}
+.portfolio-edition .rho-diagram g[stroke-width="1.4"] {opacity:1;stroke-width:1.8}
+.portfolio-edition .rho-svg-label {font-size:10px;fill:#f7f8ec}
+.portfolio-edition .rho-diagram-heading,.portfolio-edition .rho-observer-figure figcaption {color:#cceade;line-height:1.75}
+.portfolio-edition .rho-tool-list {gap:0 clamp(22px,4vw,58px)}
+.portfolio-edition .rho-tool {position:relative;isolation:isolate;padding:25px 0 18px;align-content:start}
+.portfolio-edition .rho-tool h3 {font-size:clamp(31px,3.25vw,49px);margin:0 0 12px}
+.portfolio-edition .rho-tool h4 {font-size:clamp(17px,1.6vw,22px)}
+.portfolio-edition .rho-tool-copy>p {font-size:15px}
+.portfolio-edition .rho-tool-kind {color:#b6e4db;align-items:center;gap:15px}
+.portfolio-edition .rho-tool .rho-mini {width:42px;height:24px}
+.portfolio-edition .rho-tool[data-visual-system] .rho-tool-kind {min-height:88px}
+.portfolio-edition .rho-tool[data-visual-system] .rho-mini {
+  width:clamp(128px,17vw,215px);height:auto;aspect-ratio:166/78;overflow:visible;
+  color:var(--expo-metal);flex-shrink:0;transform:none;filter:drop-shadow(0 0 12px #8deedc16)
+}
+.portfolio-edition .rho-mini .visual-track {fill:none;stroke:#7c9aa9;stroke-width:1.4;opacity:.82}
+.portfolio-edition .rho-mini .visual-node {fill:#14243a;stroke:#bee9e1;stroke-width:1.35}
+.portfolio-edition .rho-mini .visual-gold {fill:#f4cc8f;stroke:#f4cc8f}
+.portfolio-edition .rho-mini .visual-aqua {fill:#8deedc;stroke:#8deedc}
+.portfolio-edition .rho-mini .visual-path {fill:none;stroke:#f4cc8f;stroke-width:2.8;stroke-linecap:round;stroke-dasharray:18 82;opacity:.9;filter:drop-shadow(0 0 3px #eec38188)}
+.portfolio-edition .rho-mini .visual-path.alt {stroke:#8deedc;filter:drop-shadow(0 0 3px #8deedc88)}
+.portfolio-edition .rho-mini text {fill:#d3e7eb;font:7px var(--mono);text-anchor:middle;letter-spacing:0}
+.portfolio-edition .rho-mini .visual-arrival {transform-box:fill-box;transform-origin:center;fill:#223c46;stroke:#f4cc8f;stroke-width:1.7}
+.portfolio-edition .rho-mini .visual-allocated {transform-box:fill-box;transform-origin:right center}
+.portfolio-edition .rho-mini .visual-rank {fill:#f4cc8f;stroke:none}
+.portfolio-edition .rho-tool.visual-running .visual-path {animation:visual-pathflow 6s ease-in-out infinite}
+.portfolio-edition .rho-tool.visual-running .visual-arrival {animation:visual-arrive 6s ease-in-out infinite}
+.portfolio-edition .rho-tool.visual-running .visual-lane-a {animation:visual-lane-a 5s cubic-bezier(.45,0,.25,1) infinite}
+.portfolio-edition .rho-tool.visual-running .visual-lane-b {animation:visual-lane-b 6.7s cubic-bezier(.45,0,.25,1) infinite}
+.portfolio-edition .rho-tool.visual-running .visual-lane-c {animation:visual-lane-c 7.4s cubic-bezier(.45,0,.25,1) infinite}
+.portfolio-edition .rho-tool.visual-running .visual-allocated {animation:visual-allocation 6s ease-in-out infinite}
+.portfolio-edition .rho-tool.visual-running .visual-rank {animation:visual-rank 6s ease-in-out infinite;animation-delay:var(--delay,0s)}
+@keyframes visual-pathflow{0%,10%{stroke-dashoffset:95;opacity:.63}68%,78%{stroke-dashoffset:0;opacity:1}100%{stroke-dashoffset:-18;opacity:.63}}
+@keyframes visual-arrive{0%,58%,100%{transform:scale(1)}72%,84%{transform:scale(1.15)}}
+@keyframes visual-lane-a{0%,10%,100%{transform:translateX(0)}45%,72%{transform:translateX(46px)}}
+@keyframes visual-lane-b{0%,20%,100%{transform:translateX(0)}52%,85%{transform:translateX(-31px)}}
+@keyframes visual-lane-c{0%,30%,100%{transform:translateX(0)}60%,90%{transform:translateX(32px)}}
+@keyframes visual-allocation{0%,12%{transform:scaleX(0)}58%,90%{transform:scaleX(1)}100%{transform:scaleX(0)}}
+@keyframes visual-rank{0%,55%,100%{opacity:.68}68%,83%{opacity:1;filter:drop-shadow(0 0 5px #f4cc8f)}}
+.portfolio-edition .project:not(.featured),.portfolio-edition .atlas-card,.portfolio-edition .source-note,.portfolio-edition .research-entry {border-color:var(--expo-line)}
+.portfolio-edition .project.featured {background:linear-gradient(135deg,#25374d99,#121e31);border-color:#f4cc8f37}
+.portfolio-edition :is(a,button,select,input):focus-visible {outline:2px solid #f4cc8f;outline-offset:4px}
+html[lang=fa] .portfolio-edition :is(.hero-kicker,.studio-byline,.rho-kicker,.rho-tool-kind,.rho-note>span,.rho-exhibition-header h2,.rho-proof-ledger h2,.hero-manifesto) {font-family:Vazirmatn,Tahoma,sans-serif;letter-spacing:0}
+html[lang=fa] .portfolio-edition .hero-manifesto {font-style:normal;line-height:1.6}
+html[lang=fa] .portfolio-edition :is(.rho-exhibition-header h2,.rho-proof-ledger h2) {line-height:1.45;max-width:none}
+html[lang=fa] .portfolio-edition :is(.rho-tool h4,.rho-observer-copy h4,.rho-tool-copy>p,.rho-observer-copy>p) {line-height:1.88;letter-spacing:0}
+html[lang=fa] .portfolio-edition :is(.rho-tool h3,.rho-observer-copy h3) {font-family:var(--sans);letter-spacing:-.06em}
+@media (max-width:760px) {
+ .portfolio-edition .astral-hero .studio-portrait {width:min(100%,530px);inset:auto -18% 2% auto}
+ .portfolio-edition .astral-hero .studio-portrait .hero-mark {opacity:.38}
+ .portfolio-edition .astral-hero .studio-sigil {width:clamp(112px,26vw,155px)}
+ .portfolio-edition .rho-observer-feature {border-radius:30px 9px 30px 9px}
+ .portfolio-edition .rho-svg-label {font-size:9px}
+ .portfolio-edition .rho-tool-kind{min-height:72px}
+ .portfolio-edition .rho-tool[data-visual-system] .rho-mini{width:clamp(110px,28vw,155px)}
+ .portfolio-edition .hero-route strong {font-size:10px}
+}
+@media(max-width:350px){
+ .portfolio-edition .rho-tool[data-visual-system] .rho-mini{width:114px}
+ .portfolio-edition .rho-tool-kind {gap:7px}
+ .portfolio-edition .rho-tool h3 {font-size:33px}
+}
+@media(prefers-reduced-motion:reduce){
+ .portfolio-edition .rho-tool .rho-mini *{animation:none!important;transition:none!important}
+ .portfolio-edition .rho-diagram *{animation:none!important}
+}
+html[data-motion=paused] .portfolio-edition .rho-tool .rho-mini *,
+html[data-motion=paused] .portfolio-edition .rho-diagram *{animation:none!important}
