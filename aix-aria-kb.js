@@ -84,8 +84,8 @@ export const knowledge = {
         ]
       },
       "answers": {
-        "en": "For collaboration, engineering review or research inquiries, use the public portfolio contact: mailboxofaria@gmail.com, LinkedIn, or GitHub. Share a concrete problem, intended outcome, evaluation criteria and relevant public source. Availability, terms and compensation are agreed directly with Aria.",
-        "fa": "برای همکاری، بررسی مهندسی یا پیشنهاد پژوهشی از آدرس عمومی mailboxofaria@gmail.com، لینکدین یا گیت‌هاب استفاده کنید. بهتر است مسئله، نتیجهٔ مورد انتظار، معیار ارزیابی و منابع مرتبط را مشخص کنید. زمان‌بندی و شرایط همکاری مستقیماً با آریا توافق می‌شود."
+        "en": "For collaboration, engineering review or research inquiries, use the public portfolio contact: aix@ik.me, LinkedIn, or GitHub. Share a concrete problem, intended outcome, evaluation criteria and relevant public source. Availability, terms and compensation are agreed directly with Aria.",
+        "fa": "برای همکاری، بررسی مهندسی یا پیشنهاد پژوهشی از آدرس عمومی aix@ik.me، لینکدین یا گیت‌هاب استفاده کنید. بهتر است مسئله، نتیجهٔ مورد انتظار، معیار ارزیابی و منابع مرتبط را مشخص کنید. زمان‌بندی و شرایط همکاری مستقیماً با آریا توافق می‌شود."
       },
       "links": [
         {
@@ -93,7 +93,7 @@ export const knowledge = {
             "en": "Email Aria",
             "fa": "ایمیل به آریا"
           },
-          "url": "mailto:mailboxofaria@gmail.com"
+          "url": "mailto:aix@ik.me"
         },
         {
           "label": {
@@ -1064,7 +1064,7 @@ export const knowledge = {
             "en": "Contact Aria",
             "fa": "تماس با آریا"
           },
-          "url": "mailto:mailboxofaria@gmail.com"
+          "url": "mailto:aix@ik.me"
         },
         {
           "label": {
@@ -1093,7 +1093,7 @@ export const knowledge = {
         "en": "Contact Aria",
         "fa": "تماس با آریا"
       },
-      "url": "mailto:mailboxofaria@gmail.com"
+      "url": "mailto:aix@ik.me"
     }
   ]
 };

@@ -1,0 +1,19 @@
+/* Published research feature; intentionally scoped to the new EPG artifact. */
+.portfolio-edition .epg-publication{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,.43fr);gap:clamp(22px,4vw,60px);align-items:center;margin:30px 0 42px;padding:clamp(23px,4vw,44px);border-block:1px solid var(--expo-line,#ee9e9730);border-inline-start:2px solid var(--expo-metal,#f3bc87);background:linear-gradient(125deg,rgba(72,21,42,.20),rgba(44,16,29,.08));border-radius:0 20px 20px 0;min-width:0}
+.portfolio-edition .epg-publication-copy,.portfolio-edition .epg-publication-meta{min-width:0}
+.portfolio-edition .epg-publication .eyebrow{color:var(--expo-metal,#f3bc87);margin:0 0 12px;font-size:11px}
+.portfolio-edition .epg-publication h3{font:600 clamp(27px,3.4vw,47px)/1.21 'JetBrains Mono',ui-monospace,monospace;letter-spacing:-.064em;color:var(--expo-ink,#fff3e8);margin:0 0 16px;overflow-wrap:break-word}
+.portfolio-edition .epg-publication-summary{font-size:16px;line-height:1.82;color:var(--expo-muted,#dac7be);max-width:65ch;margin:0}
+.portfolio-edition .epg-publication-meta{border-inline-start:1px solid var(--expo-line,#ee9e9730);padding-inline-start:clamp(16px,2.5vw,31px)}
+.portfolio-edition .epg-publication-meta p{margin:0 0 13px;font-size:14px;line-height:1.6;color:var(--expo-muted,#dac7be)}
+.portfolio-edition .epg-publication-meta strong{color:var(--expo-ink,#fff3e8);font-weight:600}
+.portfolio-edition .epg-publication-meta .epg-doi{font-family:'JetBrains Mono',ui-monospace,monospace;display:inline-block;max-width:100%;overflow-wrap:anywhere;color:var(--expo-metal,#f3bc87);text-decoration:underline;text-underline-offset:4px;font-size:12px}
+.portfolio-edition .epg-publication-links{display:flex;gap:8px 18px;align-items:center;flex-wrap:wrap;margin-top:20px}
+.portfolio-edition .epg-publication-links a{display:inline-flex;gap:7px;align-items:center;min-height:44px;font-size:13px;line-height:1.45;color:var(--expo-aqua,#f2a1a2);text-decoration:underline;text-underline-offset:4px}
+.portfolio-edition .epg-publication-links .epg-primary{border:1px solid var(--expo-metal,#f3bc87);background:var(--expo-metal,#f3bc87);color:#211019;padding:9px 16px;border-radius:999px;text-decoration:none;font-weight:600}
+.portfolio-edition .epg-publication a:focus-visible{outline:2px solid var(--expo-metal,#f3bc87);outline-offset:4px}
+html[lang=fa] .portfolio-edition .epg-publication{border-radius:20px 0 0 20px}
+html[lang=fa] .portfolio-edition .epg-publication h3{font-family:Vazirmatn,Tahoma,sans-serif;letter-spacing:0;line-height:1.6}
+html[lang=fa] .portfolio-edition .epg-publication .eyebrow{letter-spacing:0}
+html[lang=fa] .portfolio-edition .epg-publication-summary{line-height:1.95}
+@media(max-width:740px){.portfolio-edition .epg-publication{grid-template-columns:minmax(0,1fr);gap:19px;margin-block:22px 30px}.portfolio-edition .epg-publication-meta{border-inline-start:0;padding-inline-start:0;border-block-start:1px solid var(--expo-line,#ee9e9730);padding-block-start:16px}.portfolio-edition .epg-publication h3{font-size:clamp(25px,6vw,36px)}.portfolio-edition .epg-publication-summary{font-size:15px}}

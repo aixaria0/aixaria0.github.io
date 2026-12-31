@@ -12,7 +12,7 @@ export function normalize(value=''){
 const hasPhrase=(query,phrase)=>Boolean(phrase)&&(' '+query+' ').includes(' '+phrase+' ');
 const hosts=new Set(['github.com','sunaria.si','www.sunaria.si','rhovision-org.github.io','aixaria0.github.io','testnet.rhobot.net','git.inference.coop','www.linkedin.com','gen.pollinations.ai']);
 export function safeUrl(value){
-  try{const url=new URL(value);if(url.href==='mailto:mailboxofaria@gmail.com')return url.href;return url.protocol==='https:'&&!url.username&&!url.password&&!url.port&&hosts.has(url.hostname)?url.href:null}catch{return null}
+  try{const url=new URL(value);if(url.href==='mailto:aix@ik.me')return url.href;return url.protocol==='https:'&&!url.username&&!url.password&&!url.port&&hosts.has(url.hostname)?url.href:null}catch{return null}
 }
 function localized(value,lang){
   if(value&&typeof value==='object')return typeof value[lang]==='string'?value[lang]:value.en||'';
